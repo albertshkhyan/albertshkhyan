@@ -1,28 +1,92 @@
 <h1 align="center">Hi, I'm Albert Shkhyan 👋</h1>
 
 <p align="center">
-  <b>Full-stack engineer from Armenia 🇦🇲 — I ship mobile and web products from idea to production.</b><br/>
-  React · React Native · Next.js · TypeScript · Node.js · NestJS
+  <b>Senior Mobile Engineer at Shiftr · 7+ years building web & mobile products that real users rely on</b><br/>
+  React Native · Expo · React · Next.js · TypeScript · Node.js · NestJS
 </p>
 
 <p align="center">
   <a href="https://albert-shkhyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6c5ce7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/albert-shkhyan-a7b200199/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:alikshkhyan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Yerevan,_Armenia-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Yerevan, Armenia" />
 </p>
 
 ---
 
 ### About me
 
-- 📱 I build **cross-platform mobile apps** (React Native / Expo, SwiftUI) and **web platforms** (React, Next.js), with NestJS + PostgreSQL behind them.
-- 🚀 I've shipped production apps in **events & ticketing, booking, e-commerce, logistics and legal tech**: some are live on the App Store.
-- 🎨 I care about **performance, clean architecture and smooth UI animations**, and I like experimenting with **Three.js / canvas graphics**.
-- 🌱 Currently going deeper into **AI-powered developer tools**, **NestJS architecture & testing**, and **algorithms**.
+I'm a frontend & mobile engineer who takes products **from idea to the App Store**. I focus on **architecture that scales, fast UIs, and the hard parts**: payments, real-time chat, offline state and complex multi-step flows.
+
+- 📱 **Mobile first:** React Native / Expo apps shipped to iOS & Android for events, booking, marketplaces, gifting and dating
+- ⚡ **Real-time systems:** live messaging and notifications with WebSockets, Socket.IO and Twilio Conversations
+- 💳 **Payments & trust:** Stripe card flows, phone/identity verification, token auth with retry & caching layers
+- 🏗️ **Frontend architecture:** Feature-Sliced Design, Redux Toolkit, React Query, Zustand, typed APIs and testing
+- 🎨 **Graphics:** interactive tools and 3D scenes with Three.js, Canvas, Fabric.js and SVG
 
 ---
 
-### ⭐ Featured projects
+### 💼 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Senior Mobile Engineer** | **Shiftr** | 2026 – present |
+| **Software Engineer** | Brainstorm Technologies | 2021 – 2026 |
+| **Front-End Developer & Mentor** | Level Up IT Center | 2019 – 2020 |
+
+<details open>
+<summary><b>Shiftr: Senior Mobile Engineer</b> (2026 – present)</summary>
+<br/>
+
+I lead mobile development on several client products at once, plus their admin web panels:
+
+| Product | What it is | Highlights |
+|---|---|---|
+| 🧰 **[Six App](https://sixapp.eu)** | Marketplace connecting people with trusted locals for everyday tasks & errands (Latvia, LV/EN/RU) | Expo + React Native on Feature-Sliced Design, maps & location, React Query + Zustand, Universal / App Links, React admin panel |
+| 🎁 **Yeraz** | Create and manage gift requests, compare gift options, coordinate delivery, pay and chat | Expo Router, **Stripe** saved cards, Firebase Google/Apple sign-in, Socket.IO chat, offline drafts, Jest + MSW + Maestro, React admin panel |
+| 💘 **Purgatory** | Dating & social connection platform | Expo SDK 57, MMKV storage, EAS dev-client builds |
+| 🦷 **Dental Clinic Planner** | Patients book consultation & treatment slots with clinic doctors | Server-owned scheduling, strict spec-driven MVP, Expo SDK 57 / RN 0.86 |
+
+- Built complex multi-step flows with validation, state persistence and smooth UX
+- Integrated **Stripe** and **Twilio** for payments and user verification
+- Built resilient API layers: caching, retry strategies and token-based auth
+- Improved performance and code quality with reusable components and clean architecture
+
+</details>
+
+<details>
+<summary><b>Brainstorm Technologies: Software Engineer</b> (2021 – 2026)</summary>
+<br/>
+
+Led frontend development across web and mobile for client products, designing APIs with backend teams. React/Next.js on the web, React Native on mobile, Node.js/NestJS behind them, and interactive canvas tools with Three.js, Fabric.js and SVG.
+
+**Mobile apps**
+
+- 🎟️ **Mementix**: event & ticketing platform with Ticketmaster import, ticket resale, raffles, referrals and Twilio chat. RTK Query, Firebase/Notifee push, Branch deep links, Sentry
+- 👕 **MyFits**: wardrobe & daily-outfit tracker with **iOS Share Extension** product scraping, deep links, React Query + Zustand
+- ⛳ **TeeSheet**: tee-time booking for golf courses and players
+- 🍽️ **Reserve-Me**: restaurant table booking with floor-plan admin tools
+
+**Web platforms**
+
+- 🚚 **MooMovesYou**: moving platform with a customer site, partner app, admin dashboard and NestJS API
+- ⚖️ **[TicketShield](https://www.ticketshield.com/)**: client intake and case workflows for a law practice
+- 🖨️ **Postcards**: print e-commerce with artwork upload, proofs, payments and fulfillment
+- 🛍️ **Sigma**: luxury fashion marketplace · 🏌️ **TeeSwap**: reciprocal tee-time booking · 🎁 **GiftReggies**: gift registry · 👟 **Unico**: sneaker configurator · 🛒 **Vendo**: Next.js marketplace
+
+</details>
+
+<details>
+<summary><b>Level Up IT Center: Front-End Developer & Mentor</b> (2019 – 2020)</summary>
+<br/>
+
+Built responsive production web apps with React and modern JavaScript, focused on rendering performance and cross-browser consistency, and **mentored junior developers** in React, JavaScript and frontend best practices.
+
+</details>
+
+---
+
+### ⭐ Open-source projects
 
 <table>
   <tr>
@@ -90,43 +154,19 @@
 
 ---
 
-### 💼 Production work
-
-<details>
-<summary><b>Commercial apps I've built</b> (the code is private, so these are product descriptions)</summary>
-<br/>
-
-**Mobile**
-
-- 🎟️ **[Mementix](https://mementix.com/)**: events, tickets & resale, raffles and in-app chat (Twilio). [App Store](https://apps.apple.com/am/app/mementix/id6472716301)
-- ⛳ **TeeSheet**: tee-time booking for golf courses and players
-- 👕 **MyFits**: wardrobe and outfit manager, rebuilt with Expo
-- 🍽️ **Reserve-Me**: restaurant table booking with floor-plan admin tools
-
-**Web**
-
-- 🚚 **[MooMovesYou](https://moomovesyou.com/)**: moving platform with a customer site, partner app, admin dashboard and NestJS API
-- ⚖️ **[TicketShield](https://www.ticketshield.com/)**: client intake and case workflows for a law practice
-- 🖨️ **Postcards**: print e-commerce with artwork upload, proofs, payments and fulfillment
-- 🛍️ **Sigma**: luxury fashion marketplace with catalog, checkout and admin
-- 🏌️ **TeeSwap**: reciprocal tee-time booking for members and clubs
-- 🎁 **GiftReggies**: gift registry with public wishlists and group contributions
-- 👟 **Unico**: custom sneaker configurator and store
-- 🛒 **Vendo**: Next.js buy/sell marketplace with payments
-
-</details>
-
----
-
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite,nodejs,nestjs,graphql,postgres,mongodb,prisma,swift,docker,aws,jest,git,figma&perline=9" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,redux,tailwind,sass,vite,webpack,nodejs,nestjs,express,graphql,postgres,mongodb,prisma,firebase,threejs,swift,docker,aws,gcp,jest,vitest,git,figma&perline=9" alt="Tech stack" />
 </p>
 
-<p align="center">
-  <sub><b>Mobile:</b> React Native · Expo · SwiftUI &nbsp;|&nbsp; <b>Web:</b> React · Next.js · Tailwind · Zustand &nbsp;|&nbsp; <b>Backend:</b> Node.js · NestJS · GraphQL · PostgreSQL · MongoDB · Prisma &nbsp;|&nbsp; <b>Cloud & tools:</b> Docker · AWS S3 · Jest · Swagger</sub>
-</p>
+| | |
+|---|---|
+| **Mobile** | React Native, Expo (Router, EAS), SwiftUI, Xcode, Android Studio, Stripe, Firebase, Notifee, Branch, Sentry |
+| **Web** | React, Next.js, Vue, Redux Toolkit, React Query, Zustand, MobX, Tailwind, Styled Components, Storybook |
+| **Backend** | Node.js, NestJS, Express, REST, GraphQL, Socket.IO, Twilio Conversations, PostgreSQL, MongoDB, Prisma, TypeORM |
+| **Graphics & data** | Three.js / WebGL, Canvas API, Fabric.js, D3.js, Chart.js, Recharts |
+| **Quality & infra** | Jest, Vitest, React Testing Library, MSW, Maestro, Lighthouse / Web Vitals, Docker, AWS S3, Google Cloud Build |
 
 ---
 
@@ -140,5 +180,5 @@
 ---
 
 <p align="center">
-  💬 Open to interesting product work. The best way to reach me is <a href="https://www.linkedin.com/in/albert-shkhyan-a7b200199/">LinkedIn</a> or <a href="mailto:alikshkhyan@gmail.com">email</a>.
+  💬 Open to senior mobile / frontend roles and interesting product work. Reach me on <a href="https://www.linkedin.com/in/albert-shkhyan-a7b200199/">LinkedIn</a> or by <a href="mailto:alikshkhyan@gmail.com">email</a>.
 </p>
